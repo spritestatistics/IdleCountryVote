@@ -1,0 +1,167 @@
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+#header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+}
+
+#headerLeft {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+}
+
+#headerTitle {
+    font-size: 100px;
+}
+
+#headerRight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.headerStat {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 24px;
+}
+
+/* ========================= */
+/* MAIN LAYOUT */
+/* ========================= */
+
+#main {
+    display: flex;
+    flex-direction: row;
+}
+
+#countries {
+    width: 75%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: -100px;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* ========================= */
+/* COUNTRY ROWS */
+/* ========================= */
+
+.countryRow {
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.row1 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 30px;
+    font-size: 18px;
+}
+
+.row1 .name {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.flag {
+    font-size: 60px;
+    display: inline-block;
+    width: 60px;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.row2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 30px;
+    font-size: 18px;
+    padding-left: 68px;
+}
+
+.row2 .points,
+.row2 .votes {
+    min-width: 250px;
+    text-align: left;
+}
+
+/* ========================= */
+/* RIGHT PANEL */
+/* ========================= */
+
+#sidePanel {
+    width: 30%;
+    padding-left: 200px;
+}
+
+#sidePanel h2 {
+    margin-top: 0;
+}
+
+/* ========================= */
+/* LATEST VOTES — 10 VERTICAL × 5 HORIZONTAL */
+/* ========================= */
+
+#latestVotes {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 across */
+    grid-auto-rows: 80px;                  /* 10 down with 50 flags */
+    gap: 1px;                              /* 1px between flags */
+}
+
+.latestVoteFlag {
+    font-size: 80px;
+    line-height: 80px;
+    text-align: center;
+}
+
+/* ========================= */
+/* MILESTONES */
+/* ========================= */
+
+#milestoneContainer {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.milestoneColumn {
+    width: 50%;
+}
+
+.milestoneItem {
+    font-size: 25px;
+    padding: 5px 0;
+    display: flex;
+    gap: 6px;
+}

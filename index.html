@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Country Battles!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/socket.io/socket.io.js"></script>
+    <script defer src="client.js"></script>
+</head>
+
+<body>
+
+<div id="header">
+
+    <div id="headerLeft">
+        <div id="headerTitle">IdleCountryVote</div>
+
+        <div class="headerStat">
+            <span id="headerVotes">Total votes: 0</span>
+        </div>
+        <div class="headerStat">
+            <span id="headerPoints">Total points: 0</span>
+        </div>
+    </div>
+
+    <div id="headerRight">
+        <div class="headerStat">
+            <span id="headerRotation">Next: 15s</span>
+        </div>
+        <div class="headerStat">
+            <span id="headerUTC">UTC: --:--:--</span>
+        </div>
+    </div>
+
+</div>
+
+<div id="main">
+    <div id="countries"></div>
+
+    <div id="sidePanel">
+        <h2>Latest votes</h2>
+        <div id="latestVotes"></div>
+
+        <div id="milestoneContainer">
+            <div class="milestoneColumn">
+                <h3>Vote milestones</h3>
+                <div id="voteMilestones"></div>
+            </div>
+
+            <div class="milestoneColumn">
+                <h3>Point milestones</h3>
+                <div id="pointMilestones"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
